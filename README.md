@@ -19,6 +19,7 @@ The theme includes a powerful library of custom blocks located in the `/blocks` 
 
 | Block Name | Description |
 | :--- | :--- |
+| **Coming Soon** | High-impact feature teaser with glassmorphism and animated backgrounds. |
 | **Hero** | Advanced dynamic slider with radial gradients and curve overlays. |
 | **Neobank Section** | Multi-card layout for showcasing digital banking services. |
 | **Effortless Banking** | Interactive feature showcase with custom icon lists. |
