@@ -271,7 +271,7 @@ main>*:last-child {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: clamp(20px, 4vw, 28px);
+    font-size: clamp(20px, 4vw, 36px);
     font-weight: 700;
     font-family: var(--wp--preset--font-family--poppins);
     box-shadow: 0 4px 15px rgba(0, 139, 255, 0.2);
