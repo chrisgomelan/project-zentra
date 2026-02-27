@@ -163,6 +163,7 @@ main>*:last-child {
     color: #0F3460 !important;
     border: none !important;
     border-radius: 7px !important;
+    font-family: var(--bs-font-sans-serif) !important;
     font-weight: 600 !important;
     font-size: 24px !important;
     display: inline-flex;
@@ -191,6 +192,7 @@ main>*:last-child {
     border: none !important;
     box-shadow: none !important;
     padding: 0 !important;
+    font-family: var(--bs-font-sans-serif) !important;
     font-size: 24px !important;
     font-weight: 400 !important;
     text-transform: uppercase;
@@ -213,6 +215,7 @@ main>*:last-child {
     border: 1px solid #FFFFFF !important;
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) !important;
     border-radius: 7px !important;
+    font-family: var(--bs-font-sans-serif) !important;
     font-size: 24px !important;
     font-weight: 600 !important;
     display: inline-flex;

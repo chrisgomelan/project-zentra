@@ -36,7 +36,7 @@
 
 .z-contact-card-title {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 48px;
+    font-size: clamp(32px, 5vw, 48px);
     font-weight: 600;
     color: #008BFF;
     margin: 0 0 12px 0;
@@ -45,7 +45,7 @@
 
 .z-contact-card-subtitle {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 16px;
+    font-size: clamp(14px, 2vw, 16px);
     font-weight: 400;
     color: #222222;
     margin-bottom: 40px;
@@ -61,7 +61,7 @@
 
 .z-form-group label {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 25px;
+    font-size: clamp(18px, 3vw, 25px);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -103,7 +103,7 @@
 
 .z-textarea-group textarea::placeholder {
     color: #595959;
-    font-size: 25px;
+    font-size: clamp(18px, 3vw, 25px);
     line-height: 1.5;
     font-weight: 400;
     font-style: italic;
@@ -127,7 +127,7 @@
     padding: 15px 40px;
     min-height: 60px;
     font-family: 'Inter', sans-serif;
-    font-size: 20px;
+    font-size: clamp(16px, 2vw, 20px);
     font-weight: 600;
     border: none;
     border-radius: 10px;
@@ -148,14 +148,24 @@
 
 /* Contact Methods Styles */
 .z-contact-method {
-    margin-bottom: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    align-items: flex-start;
+}
+
+.z-contact-methods-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
 }
 
 .z-method-header {
     display: flex;
     align-items: center;
-    gap: 15px;
-    margin-bottom: 12px;
+    gap: 10px;
+    padding: 10px;
 }
 
 .z-method-header i {
@@ -165,29 +175,33 @@
 
 .z-method-header h3 {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 22px;
-    font-weight: 600;
-    color: #444;
+    font-size: clamp(20px, 3vw, 25px);
+    font-weight: 400;
+    color: #222222;
     margin: 0;
 }
 
 .z-method-content {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
     text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
 }
 
 .z-method-highlight {
     color: #008BFF !important;
-    font-weight: 400;
+    font-weight: 500;
     font-size: 16px;
     margin-bottom: 5px;
 }
 
 .z-method-content p {
-    font-size: 14px;
-    color: #444;
-    line-height: 1.5;
-    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+    line-height: 1;
 }
 
 .z-method-detail {
@@ -215,7 +229,8 @@
     }
 
     .z-contact-card-title {
-        font-size: 32px;
+        /* Already handled by clamp, but keeping for specificity if needed or further reduction */
+        font-size: clamp(28px, 4vw, 32px);
     }
 
     .z-form-group label {

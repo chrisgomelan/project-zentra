@@ -19,6 +19,74 @@
         "methodsTitle": {
             "type": "string",
             "default": "Contact Methods"
+        },
+        "supportIcon": {
+            "type": "string",
+            "default": "fa-solid fa-phone"
+        },
+        "supportTitle": {
+            "type": "string",
+            "default": "Customer Support"
+        },
+        "supportHighlight": {
+            "type": "string",
+            "default": "24/7 Customer Assistance"
+        },
+        "supportDesc": {
+            "type": "string",
+            "default": "Speak with our support specialists for immediate help with your banking needs."
+        },
+        "supportDetailLabel": {
+            "type": "string",
+            "default": "Phone:"
+        },
+        "supportDetailValue": {
+            "type": "string",
+            "default": "+6394206678"
+        },
+        "emailIcon": {
+            "type": "string",
+            "default": "fa-solid fa-envelope"
+        },
+        "emailTitle": {
+            "type": "string",
+            "default": "Email Support"
+        },
+        "emailHighlight": {
+            "type": "string",
+            "default": "Email Us Anytime"
+        },
+        "emailDesc": {
+            "type": "string",
+            "default": "Send your inquiries or concerns and our team will respond promptly."
+        },
+        "emailDetailLabel": {
+            "type": "string",
+            "default": "Email:"
+        },
+        "emailDetailValue": {
+            "type": "string",
+            "default": "support@zentra.com"
+        },
+        "chatIcon": {
+            "type": "string",
+            "default": "fa-solid fa-comment-dots"
+        },
+        "chatTitle": {
+            "type": "string",
+            "default": "Live Chat"
+        },
+        "chatHighlight": {
+            "type": "string",
+            "default": "Instant Chat Support"
+        },
+        "chatDesc": {
+            "type": "string",
+            "default": "Chat with our support team directly through the app or website."
+        },
+        "chatBtnText": {
+            "type": "string",
+            "default": "Start Live Chat"
         }
     },
     "supports": {

@@ -90,7 +90,7 @@
     color: #ffffff;
     padding: 12px 24px;
     border-radius: 30px;
-    font-size: 36px;
+    font-size: clamp(16px, 4vw, 36px);
     font-weight: 600;
     width: fit-content;
     box-shadow: 0 4px 15px rgba(0, 139, 255, 0.3);
@@ -112,7 +112,7 @@
 }
 
 .feature-box li {
-    font-size: 30px;
+    font-size: clamp(16px, 3.5vw, 30px);
     font-weight: 600;
     padding: 8px 0;
     position: relative;
@@ -185,12 +185,7 @@
     }
 
     .feature-badge {
-        font-size: 16px;
         padding: 10px 20px;
-    }
-
-    .feature-box li {
-        font-size: 16px;
     }
 
     .feature-dots-container {
@@ -255,7 +250,7 @@
 }
 
 .z-card-content h3 {
-    font-size: 20px;
+    font-size: clamp(18px, 2.5vw, 20px);
     font-weight: 700;
     margin-bottom: 15px;
     line-height: 88%;
@@ -263,7 +258,7 @@
 }
 
 .z-card-content p {
-    font-size: 15px;
+    font-size: clamp(14px, 2vw, 15px);
     line-height: 150%;
     margin-bottom: 25px;
     opacity: 0.9;
@@ -349,7 +344,7 @@
 
 .slider2-content h2 {
     font-family: 'Poppins', Arial, sans-serif;
-    font-size: 36px;
+    font-size: clamp(22px, 4vw, 36px);
     font-weight: 700;
     line-height: 1;
     letter-spacing: 0;
@@ -359,7 +354,7 @@
 
 .slider2-content p {
     font-family: 'Poppins', Arial, sans-serif;
-    font-size: 32px;
+    font-size: clamp(16px, 3.5vw, 32px);
     font-weight: 500;
     line-height: 1;
     letter-spacing: 0;
@@ -396,13 +391,9 @@
         max-width: 98vw;
     }
 
-    .slider2-content h2 {
-        font-size: 28px;
-    }
 
-    .slider2-content p {
-        font-size: 22px;
-    }
+
+
 
     .slider2-img {
         width: 30%;
@@ -450,13 +441,9 @@
         text-align: center;
     }
 
-    .slider2-content h2 {
-        font-size: 22px;
-    }
 
-    .slider2-content p {
-        font-size: 16px;
-    }
+
+
 
     .slider2-dots {
         position: relative;

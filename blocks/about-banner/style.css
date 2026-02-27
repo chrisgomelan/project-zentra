@@ -63,7 +63,7 @@
 
 .z-about-banner-tagline {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 24px;
+    font-size: clamp(14px, 2.5vw, 24px);
     font-weight: 400;
     background: linear-gradient(90deg, #008BFF 0%, #E4FF30 50%, #008BFF 100%);
     -webkit-background-clip: text;
@@ -76,7 +76,7 @@
 
 .z-about-banner-title {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: clamp(24px, 5vw, 36px);
+    font-size: clamp(26px, 5vw, 36px);
     font-weight: 700;
     color: #222222;
     margin: 20px 0;
@@ -96,18 +96,14 @@
 .z-about-description,
 .z-about-mission {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: clamp(16px, 3vw, 20px);
-    font-weight: 400;
+    font-size: clamp(16px, 3vw, 32px);
+    font-weight: 300;
     line-height: 1.6;
     color: #222222;
     margin: 0;
     max-width: 90%;
 }
 
-.z-about-description {
-    color: #222222;
-    /* Blue color for main description like in image */
-}
 
 .z-about-banner-custom-content {
     width: 90%;
@@ -122,13 +118,11 @@
         padding: 7rem 0 4rem 0;
     }
 
-    .z-about-banner-title {
-        font-size: 32px;
-    }
+
 
     .z-about-description,
     .z-about-mission {
-        font-size: 18px;
+        /* Handled by clamp */
         max-width: 95%;
     }
 }
@@ -143,18 +137,13 @@
         max-width: 250px;
     }
 
-    .z-about-banner-tagline {
-        font-size: 14px;
-    }
-
     .z-about-banner-title {
-        font-size: 26px;
         margin: 15px 0;
     }
 
     .z-about-description,
     .z-about-mission {
-        font-size: 16px;
+        /* Handled by clamp */
         text-align: center;
         max-width: 100%;
     }

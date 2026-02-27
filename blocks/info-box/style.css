@@ -14,7 +14,7 @@
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
     font-weight: 600;
     margin: 0;
-    font-size: 35px !important;
+    font-size: clamp(24px, 4vw, 35px) !important;
     line-height: 1.2;
 }
 
@@ -30,7 +30,7 @@
 
 .z-info-description {
     font-family: var(--wp--preset--font-family--poppins);
-    font-size: 32px;
+    font-size: clamp(18px, 3vw, 32px) !important;
     font-weight: 400;
     text-align: left;
     line-height: 150%;
@@ -52,13 +52,7 @@
         height: 20px;
     }
 
-    .z-info-title {
-        font-size: 24px !important;
-    }
 
-    .z-info-description {
-        font-size: 18px;
-    }
 
     .z-info-box {
         max-width: 100%;
