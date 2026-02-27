@@ -1,6 +1,6 @@
 <?php
 //Enqueue parent and child theme styles
-function enqueue_parent_styles()
+function zentra_child_enqueue_styles()
 {
 	// Load Google Fonts (Inter and Poppins)
 	wp_enqueue_style('google-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap', false);
@@ -36,13 +36,9 @@ function enqueue_parent_styles()
 	wp_enqueue_style('zentra-scroll-top-css', get_stylesheet_directory_uri() . '/assets/css/scroll-top.css', array(), '1.0.0');
 	wp_enqueue_script('zentra-scroll-top-js', get_stylesheet_directory_uri() . '/assets/js/scroll-top.js', array(), '1.0.0', true);
 
-	// Load Coming Soon assets (only for the features page)
-	if (is_page('feature')) {
-		wp_enqueue_style('zentra-coming-soon-css', get_stylesheet_directory_uri() . '/assets/css/coming-soon.css', array(), '1.0.0');
-	}
-
+	// Assets for blocks are handled via block.json
 }
-add_action('wp_enqueue_scripts', 'enqueue_parent_styles');
+add_action('wp_enqueue_scripts', 'zentra_child_enqueue_styles');
 
 function zentra_register_blocks()
 {
@@ -61,6 +57,7 @@ function zentra_register_blocks()
 	register_block_type(__DIR__ . '/blocks/contact-section');
 	register_block_type(__DIR__ . '/blocks/office-address');
 	register_block_type(__DIR__ . '/blocks/stay-safe');
+	register_block_type(__DIR__ . '/blocks/coming-soon');
 }
 add_action('init', 'zentra_register_blocks');
 

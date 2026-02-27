@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/coming-soon",
+    "version": "1.0.0",
+    "title": "Zentra Coming Soon",
+    "category": "theme",
+    "icon": "clock",
+    "description": "A premium coming soon block with animated backgrounds and customizable text.",
+    "attributes": {
+        "badgeText": {
+            "type": "string",
+            "default": "Coming Soon"
+        },
+        "mainTitle": {
+            "type": "string",
+            "default": "Exciting New Features are on the Way"
+        },
+        "description": {
+            "type": "string",
+            "default": "We're working hard to bring you even more powerful tools for your digital banking experience. Stay tuned for the unveiling of Zentra Features."
+        },
+        "showHomeButton": {
+            "type": "boolean",
+            "default": true
+        },
+        "showContactButton": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

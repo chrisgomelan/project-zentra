@@ -32,9 +32,9 @@
 
 .blob-2 {
     background: radial-gradient(circle, #E6FF40 0%, rgba(230, 255, 64, 1) 70%);
-    bottom: -150px;
     right: -100px;
     opacity: 0.3;
+    top: 20rem;
 }
 
 .blob-3 {
