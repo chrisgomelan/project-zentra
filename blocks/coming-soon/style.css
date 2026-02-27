@@ -72,7 +72,7 @@
     color: #132840;
     padding: 8px 20px;
     border-radius: 50px;
-    font-size: 14px;
+    font-size: clamp(12px, 2vw, 14px);
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2px;
@@ -89,7 +89,7 @@
 }
 
 .cs-content p {
-    font-size: 18px;
+    font-size: clamp(16px, 2.5vw, 18px);
     opacity: 0.8;
     margin-bottom: 40px;
     line-height: 1.6;

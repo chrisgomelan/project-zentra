@@ -8,6 +8,10 @@
     "icon": "email-alt",
     "description": "A contact section with a form and contact methods in two columns.",
     "attributes": {
+        "cf7ID": {
+            "type": "string",
+            "default": "a17c0fb"
+        },
         "formTitle": {
             "type": "string",
             "default": "Send Us a Message"

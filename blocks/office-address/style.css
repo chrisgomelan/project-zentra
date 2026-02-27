@@ -43,7 +43,7 @@
 
 .z-help-title {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 48px;
+    font-size: clamp(28px, 5vw, 48px);
     font-weight: 600;
     color: #0089FF;
     text-align: left;
@@ -51,7 +51,7 @@
 
 .z-help-desc {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 25px;
+    font-size: clamp(16px, 3vw, 25px);
     color: #222;
     text-align: center;
     line-height: 1.5;
@@ -66,7 +66,7 @@
     padding: 15px 35px;
     border-radius: 10px;
     font-family: 'Inter', sans-serif;
-    font-size: 18px;
+    font-size: clamp(16px, 2vw, 18px);
     font-weight: 700;
     text-decoration: none;
     transition: all 0.3s ease;
@@ -94,7 +94,7 @@
 
 .z-address-title {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 48px;
+    font-size: clamp(28px, 5vw, 48px);
     font-weight: 600;
     color: #0089FF;
     margin: 0 0 15px 0;
@@ -110,7 +110,7 @@
 
 .z-office-name {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 25px;
+    font-size: clamp(18px, 3vw, 25px);
     font-weight: 600;
     color: #222;
     margin: 0 0 25px 0;
@@ -119,7 +119,7 @@
 
 .z-address-details p {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 25px;
+    font-size: clamp(16px, 3vw, 25px);
     color: #222;
     line-height: 1.4;
     margin: 0 0 5px 0;
@@ -169,13 +169,7 @@
         padding: 40px 30px;
     }
 
-    .z-help-title,
-    .z-address-title {
-        font-size: 28px;
-    }
 
-    .z-help-desc,
-    .z-address-details p {
-        font-size: 16px;
-    }
+
+
 }

@@ -21,7 +21,7 @@
 
 .z-effortless-top-title {
     text-align: center;
-    font-size: 40px;
+    font-size: clamp(28px, 5vw, 40px);
     font-weight: 700;
     color: #362F4F;
     margin-bottom: 60px;
@@ -44,7 +44,7 @@
 }
 
 .z-feature-text {
-    font-size: 24px;
+    font-size: clamp(18px, 3vw, 24px);
     font-weight: 600;
     color: #362F4F;
 }
@@ -76,7 +76,7 @@
 }
 
 .z-effortless-main-title {
-    font-size: 36px;
+    font-size: clamp(24px, 4vw, 36px);
     font-weight: 600;
     color: #362F4F;
     margin-bottom: 15px;
@@ -101,7 +101,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 12px 0;
-    font-size: 18px;
+    font-size: clamp(16px, 2vw, 18px);
     font-weight: 600;
     color: #132840;
 }
@@ -113,7 +113,7 @@
 }
 
 .z-effortless-description {
-    font-size: 24px;
+    font-size: clamp(18px, 3vw, 24px);
     font-weight: 600;
     color: #362F4F;
     text-align: center;

@@ -105,7 +105,7 @@
 
 
 .z-content h1 {
-    font-size: 90px;
+    font-size: clamp(28px, 8vw, 90px);
     font-weight: 600;
     line-height: 1.1;
     /* Tight spacing like the screenshot */
@@ -114,6 +114,8 @@
     font-family: var(--bs-font-sans-serif);
     letter-spacing: -1px;
 }
+
+
 
 .z-description {
     font-size: clamp(16px, 2.5vw, 36px);
@@ -155,7 +157,7 @@
     padding: 1rem 2rem;
     gap: 20px 40px;
     color: #ffffff;
-    font-size: 20px;
+    font-size: clamp(14px, 2vw, 20px);
     font-weight: 600;
 }
 
@@ -278,7 +280,7 @@
     color: #132840;
     justify-content: flex-start;
     padding-left: 8%;
-    font-size: 20px;
+    font-size: clamp(16px, 2vw, 20px);
 }
 
 .z-blob-bottomright {
@@ -365,18 +367,9 @@
 
 
 
-    .z-content h1 {
-        font-size: 56px;
-    }
 
-    .z-content p {
-        font-size: 20px;
-    }
 
-    .z-btn {
-        font-size: 16px !important;
-        padding: 10px 22px !important;
-    }
+
 
     .z-curve-overlay {
         width: 85%;
@@ -411,9 +404,7 @@
     }
 
 
-    .zentra-slide:nth-child(2) .z-content h1 {
-        font-size: 48px;
-    }
+
 
     .zentra-slide:nth-child(3) {
         background-color: #ffffff !important;
@@ -433,24 +424,22 @@
 
 
     .zentra-slide:nth-child(3) .z-content h1 {
-        font-size: 48px;
         color: #132840;
     }
 
     .zentra-slide:nth-child(3) .z-content p {
-        font-size: 20px;
         color: #132840;
     }
 
     .z-btn-primary:hover,
     a.z-btn.z-btn-primary:hover {
-        font-size: 17px !important;
+        font-size: clamp(14px, 2vw, 17px) !important;
         transform: translateY(-1px) scale(1.015) !important;
     }
 
     .z-btn.z-btn-secondary:hover,
     a.z-btn.z-btn-secondary:hover {
-        font-size: 17px !important;
+        font-size: clamp(14px, 2vw, 17px) !important;
         transform: translateY(-1px) scale(1.015) !important;
     }
 }
@@ -485,16 +474,15 @@
 
 
     .z-content h1 {
-        font-size: 36px;
+        /* Handled by clamp */
     }
 
     .z-content p {
-        font-size: 16px;
         margin-bottom: 25px;
     }
 
     .z-btn {
-        font-size: 14px !important;
+        font-size: clamp(12px, 2vw, 14px) !important;
         padding: 10px 18px !important;
     }
 
@@ -521,26 +509,23 @@
     }
 
     .z-content h1 {
-        font-size: 28px;
+        /* Handled by clamp */
     }
 
     .z-content p {
-        font-size: 14px;
         margin-bottom: 20px;
     }
 
     .z-btn {
-        font-size: 12px !important;
+        font-size: clamp(10px, 2vw, 12px) !important;
         padding: 8px 16px !important;
     }
 
     .zentra-slide:nth-child(2) .z-content h1 {
-        font-size: 26px;
+        /* Handled by clamp */
     }
 
-    .zentra-slide:nth-child(3) .z-content h1 {
-        font-size: 26px;
-    }
+
 
     .z-side-image {
         height: 200px;
@@ -549,13 +534,13 @@
 
     .z-btn-primary:hover,
     a.z-btn.z-btn-primary:hover {
-        font-size: 12px !important;
+        font-size: clamp(10px, 2vw, 12px) !important;
         transform: none !important;
     }
 
     .z-btn.z-btn-secondary:hover,
     a.z-btn.z-btn-secondary:hover {
-        font-size: 12px !important;
+        font-size: clamp(10px, 2vw, 12px) !important;
         transform: none !important;
     }
 }

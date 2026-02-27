@@ -44,7 +44,7 @@
 
 .z-fits-title {
     font-family: var(--bs-font-sans-serif);
-    font-size: 40px;
+    font-size: clamp(28px, 5vw, 40px);
     font-weight: 600;
     line-height: 1.2;
     margin-bottom: 40px;
@@ -66,7 +66,7 @@
 }
 
 .z-fits-features li span {
-    font-size: 25px;
+    font-size: clamp(18px, 3vw, 25px);
     font-weight: 500;
     font-family: var(--bs-font-sans-serif);
 }
@@ -76,7 +76,7 @@
 }
 
 .z-fits-feature-text {
-    font-size: 22px;
+    font-size: clamp(16px, 2.5vw, 22px);
     font-weight: 500;
     color: #ffffff;
     opacity: 0.95;
@@ -110,7 +110,7 @@
     }
 
     .z-fits-title {
-        font-size: 32px;
+        /* Handled by clamp */
     }
 
     .z-fits-features li {

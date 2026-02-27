@@ -3,6 +3,11 @@
  * Render file for Contact Section Block
  */
 
+// CF7
+
+$cf7_id = $attributes['cf7ID'] ?? '';
+
+
 $form_title = $attributes['formTitle'] ?? 'Send Us a Message';
 $form_subtitle = $attributes['formSubtitle'] ?? 'Fill out the form below and our team will get back to you shortly.';
 $methods_title = $attributes['methodsTitle'] ?? 'Contact Methods';
@@ -45,7 +50,13 @@ $block_id = 'contact-section-' . substr(md5(serialize($attributes)), 0, 8);
                 <?php echo esc_html($form_subtitle); ?>
             </p>
 
-            <form class="z-contact-form">
+            <?php if ($cf7_id): ?>
+                <?php echo do_shortcode('[contact-form-7 id="' . $cf7_id . '"]'); ?>
+            <?php else: ?>
+                <p>No form selected.</p>
+            <?php endif; ?>
+
+            <!-- <form class="z-contact-form">
                 <div class="z-form-group">
                     <label>
                         First Name:
@@ -75,7 +86,7 @@ $block_id = 'contact-section-' . substr(md5(serialize($attributes)), 0, 8);
                 <div class="z-form-submit">
                     <button type="submit" id="btnSubmit" class="z-btn-primary">Submit</button>
                 </div>
-            </form>
+            </form> -->
         </div>
 
         <!-- Right Column: Methods -->
@@ -97,7 +108,9 @@ $block_id = 'contact-section-' . substr(md5(serialize($attributes)), 0, 8);
                         <p><?php echo esc_html($support_desc); ?></p>
                     </div>
                     <?php if ($support_detail_value): ?>
-                        <p class="z-method-detail"><?php echo esc_html($support_detail_label); ?> <span><?php echo esc_html($support_detail_value); ?></span></p>
+                        <p class="z-method-detail"><?php echo esc_html($support_detail_label); ?>
+                            <span><?php echo esc_html($support_detail_value); ?></span>
+                        </p>
                     <?php endif; ?>
                 </div>
             </div>
@@ -114,7 +127,9 @@ $block_id = 'contact-section-' . substr(md5(serialize($attributes)), 0, 8);
                         <p><?php echo esc_html($email_desc); ?></p>
                     </div>
                     <?php if ($email_detail_value): ?>
-                        <p class="z-method-detail"><?php echo esc_html($email_detail_label); ?> <span><?php echo esc_html($email_detail_value); ?></span></p>
+                        <p class="z-method-detail"><?php echo esc_html($email_detail_label); ?>
+                            <span><?php echo esc_html($email_detail_value); ?></span>
+                        </p>
                     <?php endif; ?>
                 </div>
             </div>
@@ -132,9 +147,9 @@ $block_id = 'contact-section-' . substr(md5(serialize($attributes)), 0, 8);
                     </div>
                 </div>
                 <?php if ($chat_btn_text): ?>
-                <div class="z-method-action">
-                    <button id="btnLiveChat" class="z-btn-primary"><?php echo esc_html($chat_btn_text); ?></button>
-                </div>
+                    <div class="z-method-action">
+                        <button id="btnLiveChat" class="z-btn-primary"><?php echo esc_html($chat_btn_text); ?></button>
+                    </div>
                 <?php endif; ?>
             </div>
         </div>
