@@ -4,7 +4,7 @@
 .feature-slider-wrapper {
     position: relative;
     width: 100%;
-    max-width: 1000px;
+    max-width: 1300px;
     margin: auto;
     background-color: #008BFF66;
     border-radius: 20px;
@@ -90,7 +90,7 @@
     color: #ffffff;
     padding: 12px 24px;
     border-radius: 30px;
-    font-size: 18px;
+    font-size: 36px;
     font-weight: 600;
     width: fit-content;
     box-shadow: 0 4px 15px rgba(0, 139, 255, 0.3);
@@ -112,8 +112,8 @@
 }
 
 .feature-box li {
-    font-size: 20px;
-    font-weight: 500;
+    font-size: 30px;
+    font-weight: 600;
     padding: 8px 0;
     position: relative;
     padding-left: 0;
