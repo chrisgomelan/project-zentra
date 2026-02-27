@@ -1,0 +1,109 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/hero",
+    "version": "1.0.0",
+    "title": "Zentra Hero Block",
+    "category": "featured",
+    "icon": "superhero",
+    "description": "Dynamic Hero Slider for Zentra",
+    "attributes": {
+        "autoplay_interval_ms": {
+            "type": "number",
+            "default": 5000
+        },
+        "slides": {
+            "type": "array",
+            "default": [
+                {
+                    "id": "z-slide-1",
+                    "image_type": "background",
+                    "background_image": "/wp-content/uploads/2026/02/hero1-scaled.webp",
+                    "background_image_alt": "Zentra Modern Banking Hero",
+                    "side_image": "",
+                    "side_image_alt": "",
+                    "title": "Your Modern<br>Banking Solution",
+                    "description": "Manage all your finances securely in one place",
+                    "buttons": [
+                        {
+                            "text": "Get Started",
+                            "link": "#",
+                            "style_class": "is-style-zentra-primary"
+                        },
+                        {
+                            "text": "View Demo",
+                            "link": "#",
+                            "style_class": "is-style-zentra-secondary"
+                        }
+                    ],
+                    "bottom_features": [
+                        "Multi-Factor Authentication (MFA)",
+                        "End-to-End Encryption",
+                        "Regulatory Protection"
+                    ]
+                },
+                {
+                    "id": "z-slide-2",
+                    "image_type": "img",
+                    "background_image": "",
+                    "background_image_alt": "",
+                    "side_image": "/wp-content/uploads/2026/02/hero2.webp",
+                    "side_image_alt": "Zentra Mobile App Interface",
+                    "title": "Bank Smarter. Move<br>Faster.",
+                    "description": "Send, receive, and manage your money instantly<br>with a digital bank designed for everyday life.",
+                    "buttons": [
+                        {
+                            "text": "Open Free Account",
+                            "link": "#",
+                            "style_class": "is-style-zentra-primary"
+                        },
+                        {
+                            "text": "How It Works",
+                            "link": "#",
+                            "style_class": "is-style-zentra-secondary"
+                        }
+                    ],
+                    "bottom_features": [
+                        "Instant transfers",
+                        "24/7 access",
+                        "Secure by design"
+                    ]
+                },
+                {
+                    "id": "z-slide-3",
+                    "image_type": "img",
+                    "background_image": "",
+                    "background_image_alt": "",
+                    "side_image": "/wp-content/uploads/2026/02/hero3.webp",
+                    "side_image_alt": "Secure Banking Transactions",
+                    "title": "Total Control Over<br>Your Finances",
+                    "description": "Monitor balances, control spending, and protect<br>your money with bank-grade security anytime,<br>anywhere.",
+                    "buttons": [
+                        {
+                            "text": "Start Banking Securely",
+                            "link": "#",
+                            "style_class": "is-style-zentra-primary"
+                        },
+                        {
+                            "text": "Learn More",
+                            "link": "#",
+                            "style_class": "is-style-zentra-secondary"
+                        }
+                    ],
+                    "bottom_features": [
+                        "Encrypted transactions",
+                        "Biometric login",
+                        "Fraud protection"
+                    ]
+                }
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

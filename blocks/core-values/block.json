@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/core-values",
+    "version": "1.0.0",
+    "title": "Zentra Core Values",
+    "category": "widgets",
+    "icon": "awards",
+    "description": "A 2x2 grid of core value cards with blue titles.",
+    "attributes": {
+        "values": {
+            "type": "array",
+            "default": [
+                {
+                    "title": "Trust & Security",
+                    "description": "To become the leading digital banking platform trusted by people worldwide for secure and effortless money management."
+                },
+                {
+                    "title": "Innovation",
+                    "description": "We constantly evolve to deliver better banking experiences."
+                },
+                {
+                    "title": "Transparency",
+                    "description": "No hidden fees, no confusing processes — just clear and honest banking."
+                },
+                {
+                    "title": "Customer First",
+                    "description": "Every feature we build focuses on improving users' financial lives."
+                }
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

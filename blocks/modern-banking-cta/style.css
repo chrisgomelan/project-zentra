@@ -1,0 +1,176 @@
+.z-cta-section {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    /* No bottom padding to let man stand on edge */
+    background: #008BFF;
+    overflow: hidden;
+    color: #ffffff;
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    padding-bottom: 0 !important;
+    margin-bottom: -20px !important;
+    /* Overlap potential gaps */
+}
+
+/* Background Blobs */
+.z-cta-section::before,
+.z-cta-section::after {
+    content: '';
+    position: absolute;
+    width: 900px;
+    height: 900px;
+    background: radial-gradient(circle, rgba(230, 255, 64, 0.9) 0%, rgba(230, 255, 64, 0) 70%);
+    filter: blur(80px);
+    border-radius: 50%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.z-cta-section::before {
+    top: -400px;
+    left: -200px;
+}
+
+.z-cta-section::after {
+    bottom: -150px;
+    right: -100px;
+}
+
+.z-cta-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 5%;
+    position: relative;
+    z-index: 2;
+}
+
+.z-cta-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Content Side */
+.z-cta-content {
+    flex: 1.5;
+    padding: 80px 0 0 0;
+}
+
+.z-cta-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 40px;
+    max-width: 800px;
+    color: #ffffff;
+}
+
+.z-cta-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.z-cta-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.z-cta-buttons .z-btn-primary {
+    min-width: 200px;
+}
+
+.z-cta-buttons .z-btn-secondary {
+    min-width: 200px;
+    border: 1px solid #000000 !important;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) !important;
+    color: #000000 !important;
+    background-color: transparent !important;
+}
+
+/* Media Side (Right) */
+.z-cta-media {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-self: flex-end;
+    height: 100%;
+}
+
+.z-cta-man {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    /* Eliminate ghost height from relative shift */
+    margin-bottom: -6rem;
+    position: relative;
+    top: 6rem;
+    z-index: 10;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .z-cta-title {
+        font-size: clamp(32px, 5vw, 42px);
+    }
+
+    .z-cta-man {
+        top: 4rem;
+        /* Reduce offset for tablet */
+    }
+}
+
+@media (max-width: 768px) {
+    .z-cta-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .z-cta-content {
+        padding: 60px 0 0 0;
+        width: 100%;
+    }
+
+    .z-cta-title {
+        font-size: 28px;
+        margin-bottom: 25px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .z-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .z-cta-buttons .z-btn-primary,
+    .z-cta-buttons .z-btn-secondary {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .z-cta-media {
+        width: 100%;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .z-cta-man {
+        max-width: 320px;
+        top: 0;
+        /* Reset top offset on mobile */
+        margin-bottom: 0;
+    }
+
+    .z-cta-section::before,
+    .z-cta-section::after {
+        width: 300px;
+        height: 300px;
+    }
+}

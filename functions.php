@@ -1,0 +1,99 @@
+<?php
+//Enqueue parent and child theme styles
+function enqueue_parent_styles()
+{
+	// Load Google Fonts (Inter and Poppins)
+	wp_enqueue_style('google-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap', false);
+
+	// Load Bootstrap CSS
+	wp_enqueue_style('bootstrap-css', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css', array(), '5.3.3');
+	// Load Bootstrap JS
+	wp_enqueue_script('bootstrap-js', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js', array(), '5.3.3', true);
+
+	// Load FontAwesome
+	wp_enqueue_style('font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css', array(), '6.5.1');
+
+	//Load parent theme styles
+	wp_enqueue_style('parent-style', get_template_directory_uri() . '/style.css');
+	//Load child theme styles
+	wp_enqueue_style('child-style', get_stylesheet_directory_uri() . '/style.css', array('parent-style', 'bootstrap-css', 'google-fonts'), wp_get_theme()->get('Version'));
+	// Load Header specific assets
+	wp_enqueue_style('zentra-header-css', get_stylesheet_directory_uri() . '/assets/css/header.css', array('child-style'), '1.0.0');
+	wp_enqueue_script('zentra-header-js', get_stylesheet_directory_uri() . '/assets/js/header.js', array(), '1.0.0', true);
+
+	// Load Scroll Reveal assets
+	wp_enqueue_style('zentra-reveal-css', get_stylesheet_directory_uri() . '/assets/css/scroll-reveal.css', array('child-style'), '1.0.0');
+	wp_enqueue_script('zentra-reveal-js', get_stylesheet_directory_uri() . '/assets/js/scroll-reveal.js', array(), '1.0.0', true);
+
+	// Load Footer specific assets
+	wp_enqueue_style('zentra-footer-css', get_stylesheet_directory_uri() . '/assets/css/footer.css', array('child-style'), '1.0.0');
+
+	// Load Preloader assets
+	wp_enqueue_style('zentra-preloader-css', get_stylesheet_directory_uri() . '/assets/css/preloader.css', array(), '1.0.0');
+	wp_enqueue_script('zentra-preloader-js', get_stylesheet_directory_uri() . '/assets/js/preloader.js', array(), '1.0.0', true);
+
+	// Load Scroll to Top assets
+	wp_enqueue_style('zentra-scroll-top-css', get_stylesheet_directory_uri() . '/assets/css/scroll-top.css', array(), '1.0.0');
+	wp_enqueue_script('zentra-scroll-top-js', get_stylesheet_directory_uri() . '/assets/js/scroll-top.js', array(), '1.0.0', true);
+
+	// Load Coming Soon assets (only for the features page)
+	if (is_page('feature')) {
+		wp_enqueue_style('zentra-coming-soon-css', get_stylesheet_directory_uri() . '/assets/css/coming-soon.css', array(), '1.0.0');
+	}
+
+}
+add_action('wp_enqueue_scripts', 'enqueue_parent_styles');
+
+function zentra_register_blocks()
+{
+	register_block_type(__DIR__ . '/blocks/hero');
+	register_block_type(__DIR__ . '/blocks/neobank-section');
+	register_block_type(__DIR__ . '/blocks/scroll-reveal');
+	register_block_type(__DIR__ . '/blocks/zentra-footer');
+	register_block_type(__DIR__ . '/blocks/testimonials');
+	register_block_type(__DIR__ . '/blocks/effortless-banking');
+	register_block_type(__DIR__ . '/blocks/banking-fits-life');
+	register_block_type(__DIR__ . '/blocks/modern-banking-cta');
+	register_block_type(__DIR__ . '/blocks/about-banner');
+	register_block_type(__DIR__ . '/blocks/info-box');
+	register_block_type(__DIR__ . '/blocks/why-choose');
+	register_block_type(__DIR__ . '/blocks/core-values');
+	register_block_type(__DIR__ . '/blocks/contact-section');
+	register_block_type(__DIR__ . '/blocks/office-address');
+	register_block_type(__DIR__ . '/blocks/stay-safe');
+}
+add_action('init', 'zentra_register_blocks');
+
+
+
+/**
+ * Force Relative URLs for scripts and styles to fix Local Live Link issues
+ * but ONLY for local assets.
+ */
+function zentra_make_link_relative($src)
+{
+	if (is_admin() || !$src || !is_string($src)) {
+		return $src;
+	}
+
+	// If it's an external URL (CDN), don't make it relative
+	if (preg_match('/^(https?:)?\/\//i', $src) && !strpos($src, $_SERVER['HTTP_HOST'])) {
+		return $src;
+	}
+
+	return wp_make_link_relative($src);
+}
+
+// Add filter to handle style loader tags for crossorigin
+add_filter('style_loader_tag', function ($tag, $handle) {
+	if ($handle === 'font-awesome') {
+		return str_replace(" href=", " crossorigin='anonymous' href=", $tag);
+	}
+	return $tag;
+}, 10, 2);
+
+if (defined('WP_CLI') || isset($_SERVER['HTTP_X_ORIGINAL_HOST'])) {
+	add_filter('script_loader_src', 'zentra_make_link_relative', 99);
+	add_filter('style_loader_src', 'zentra_make_link_relative', 99);
+}
+?>

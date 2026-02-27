@@ -1,0 +1,75 @@
+.z-info-box {
+    margin-bottom: 40px;
+    max-width: 100%;
+}
+
+.z-info-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.z-info-title {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-weight: 600;
+    margin: 0;
+    font-size: 35px !important;
+    line-height: 1.2;
+}
+
+.z-info-triangle {
+    display: flex;
+    align-items: center;
+}
+
+.z-info-triangle img {
+    width: 51px;
+    height: 51px;
+}
+
+.z-info-description {
+    font-family: var(--wp--preset--font-family--poppins);
+    font-size: 32px;
+    font-weight: 400;
+    text-align: left;
+    line-height: 150%;
+    margin: 0;
+}
+
+
+.z-info-description p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .z-info-header {
+        gap: 10px;
+    }
+
+    .z-info-triangle img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .z-info-title {
+        font-size: 24px !important;
+    }
+
+    .z-info-description {
+        font-size: 18px;
+    }
+
+    .z-info-box {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+.z-info-line {
+    border: none;
+    border-top: 1px solid #000000;
+    margin: 30px 0 0 0;
+    width: 100%;
+    opacity: 1;
+}

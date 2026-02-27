@@ -1,0 +1,73 @@
+/* --- SCROLL REVEAL ANIMATIONS --- */
+
+.z-reveal {
+    opacity: 0;
+    transition-duration: 0.8s;
+    transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transition-property: opacity, transform;
+    will-change: opacity, transform;
+}
+
+/* Animation Types */
+.z-reveal[data-animation="fade-up"] {
+    transform: translateY(40px);
+}
+
+.z-reveal[data-animation="fade-down"] {
+    transform: translateY(-40px);
+}
+
+.z-reveal[data-animation="fade-left"] {
+    transform: translateX(40px);
+}
+
+.z-reveal[data-animation="fade-right"] {
+    transform: translateX(-40px);
+}
+
+.z-reveal[data-animation="scale-in"] {
+    transform: scale(0.9);
+}
+
+.z-reveal[data-animation="fade"] {
+    transform: none;
+}
+
+/* Active State */
+.z-reveal.z-active {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+}
+
+/* Delays */
+.z-reveal[data-delay="100"] {
+    transition-delay: 0.1s;
+}
+
+.z-reveal[data-delay="200"] {
+    transition-delay: 0.2s;
+}
+
+.z-reveal[data-delay="300"] {
+    transition-delay: 0.3s;
+}
+
+.z-reveal[data-delay="400"] {
+    transition-delay: 0.4s;
+}
+
+.z-reveal[data-delay="500"] {
+    transition-delay: 0.5s;
+}
+
+.z-reveal[data-delay="600"] {
+    transition-delay: 0.6s;
+}
+
+.z-reveal[data-delay="700"] {
+    transition-delay: 0.7s;
+}
+
+.z-reveal[data-delay="800"] {
+    transition-delay: 0.8s;
+}

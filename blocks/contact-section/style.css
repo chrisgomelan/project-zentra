@@ -1,0 +1,230 @@
+.z-contact-section {
+    padding: 60px 0;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.z-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.z-contact-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 50px 40px;
+    position: relative;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    /* Matches other Zentra cards */
+    overflow: hidden;
+    height: 100%;
+}
+
+/* Blue triangle accent */
+.z-card-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background: #008BFF;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.z-contact-card-title {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 48px;
+    font-weight: 600;
+    color: #008BFF;
+    margin: 0 0 12px 0;
+    text-align: left;
+}
+
+.z-contact-card-subtitle {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+/* Form Styles */
+.z-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.z-form-group label {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    gap: 1.5rem;
+    color: #222222;
+}
+
+.z-contact-form input[type="text"],
+.z-contact-form input[type="email"],
+.z-contact-form textarea {
+    background-color: #F0F0F0;
+    border: none !important;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    width: 100%;
+}
+
+.z-form-group input {
+    max-width: 320px;
+    /* Aligns with image's shorter-looking row inputs */
+    flex: 1;
+}
+
+.z-textarea-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.z-textarea-group label {
+    display: block;
+    font-style: italic;
+    color: #666;
+    text-align: left;
+}
+
+.z-textarea-group textarea::placeholder {
+    color: #595959;
+    font-size: 25px;
+    line-height: 1.5;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.z-contact-form textarea {
+    min-height: 180px;
+    resize: none;
+}
+
+.z-form-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#btnSubmit,
+.z-btn-chat {
+    background: #E4FF30;
+    color: #0F3460;
+    padding: 15px 40px;
+    min-height: 60px;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#btnSubmit:hover,
+.z-btn-chat:hover {
+    background: #0F3460;
+    color: #E4FF30;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(15, 52, 96, 0.2);
+}
+
+/* Contact Methods Styles */
+.z-contact-method {
+    margin-bottom: 35px;
+}
+
+.z-method-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.z-method-header i {
+    font-size: 24px;
+    color: #444;
+}
+
+.z-method-header h3 {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 22px;
+    font-weight: 600;
+    color: #444;
+    margin: 0;
+}
+
+.z-method-content {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    text-align: left;
+}
+
+.z-method-highlight {
+    color: #008BFF !important;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.z-method-content p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.z-method-detail {
+    font-weight: 500;
+}
+
+.z-method-detail span {
+    color: #008BFF;
+}
+
+.z-method-action {
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .z-contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .z-contact-card {
+        padding: 40px 25px;
+    }
+
+    .z-contact-card-title {
+        font-size: 32px;
+    }
+
+    .z-form-group label {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .z-form-group input {
+        max-width: 100%;
+    }
+}

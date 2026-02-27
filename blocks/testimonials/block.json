@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/testimonials",
+    "version": "1.0.0",
+    "title": "Zentra Testimonials",
+    "category": "widgets",
+    "icon": "testimonial",
+    "description": "Customer testimonials section with image cards.",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Why Customers<br>Choose Us"
+        },
+        "subtitle": {
+            "type": "string",
+            "default": "Users trust our platform for secure, fast, and modern banking solutions."
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "Read More"
+        },
+        "buttonLink": {
+            "type": "string",
+            "default": "#"
+        },
+        "testimonials": {
+            "type": "array",
+            "default": [
+                {
+                    "name": "Mark D.",
+                    "role": "Freelancer",
+                    "quote": "Opening an account was incredibly fast, and managing my finances is now easier than ever. Everything I need is right in the app.",
+                    "image": "/wp-content/uploads/2026/02/testi-1.webp",
+                    "alt": "Mark D. - Freelancer Testimonial"
+                },
+                {
+                    "name": "Angela R.",
+                    "role": "Marketing Manager",
+                    "quote": "Instant transfers and real-time spending alerts help me stay in control of my budget. This bank fits perfectly with my lifestyle.",
+                    "image": "/wp-content/uploads/2026/02/testi-2.webp",
+                    "alt": "Angela R. - Marketing Manager Testimonial"
+                },
+                {
+                    "name": "Jason L.",
+                    "role": "Small Business Owner",
+                    "quote": "I love how secure and simple the platform feels. Sending money and paying bills only takes seconds",
+                    "image": "/wp-content/uploads/2026/02/testi-3.webp",
+                    "alt": "Jason L. - Small Business Owner Testimonial"
+                }
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

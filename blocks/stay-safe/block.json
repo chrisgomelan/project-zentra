@@ -1,0 +1,35 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/stay-safe",
+    "version": "1.0.0",
+    "title": "Zentra Stay Safe",
+    "category": "widgets",
+    "icon": "shield",
+    "description": "Security warning banner with title, description and side image.",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Stay Safe Online"
+        },
+        "description": {
+            "type": "string",
+            "default": "Zentra will never ask for your password or one-time codes. Always protect your banking credentials."
+        },
+        "image": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/02/stay-safe-man.webp"
+        },
+        "imageAlt": {
+            "type": "string",
+            "default": "Stay Safe Online"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

@@ -1,0 +1,164 @@
+.z-testimonials-section {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    padding: 6rem 0 0 0;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    overflow: hidden;
+    /* Contains the blobs within the viewport width */
+}
+
+.z-testi-inner-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+    /* Ensures content is above the blobs */
+}
+
+.z-testi-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.z-testi-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 64px;
+    font-weight: 800;
+    color: #232323;
+    line-height: 1.2;
+    margin: 0 0 16px 0;
+}
+
+.z-testi-subtitle {
+    font-size: 24px;
+    color: #222222;
+    font-weight: 400;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.8;
+}
+
+.z-testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 2rem;
+}
+
+.z-testi-card {
+    position: relative;
+    border-radius: 10px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.z-testi-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+
+.z-testi-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    position: relative;
+    top: -3rem;
+}
+
+.z-testi-bg::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(255, 255, 255, 1) 25%, rgba(255, 255, 255, 0.6) 45%, rgba(255, 255, 255, 0) 70%);
+}
+
+.z-testi-content {
+    position: relative;
+    z-index: 2;
+    padding: 0px 24px 30px 24px;
+    text-align: center;
+}
+
+.z-testi-quote-mark {
+    text-align: left;
+    margin-left: 0;
+}
+
+.z-testi-quote-mark img {
+    width: 28px;
+    height: auto;
+    display: block;
+}
+
+.z-testi-quote-text {
+    font-size: 16px;
+    font-style: italic;
+    color: #333333;
+    line-height: 1.6;
+    margin: 0 0 20px 0;
+    text-align: center;
+    padding: 0 10px;
+}
+
+.z-testi-author {
+    font-size: 14px;
+    font-weight: 700;
+    color: #222222;
+    margin: 0;
+    text-align: right;
+    font-family: inherit;
+}
+
+.z-testi-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin: 1rem 0;
+    padding-right: 10px;
+}
+
+.z-testi-read-more {
+    font-size: 24px;
+    color: #2222229E;
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    font-family: var(--font-heading);
+
+}
+
+.z-testi-read-more:hover {
+    color: #232323;
+}
+
+@media (max-width: 900px) {
+    .z-testi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .z-testi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .z-testi-title {
+        font-size: 32px;
+    }
+}

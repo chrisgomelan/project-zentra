@@ -1,0 +1,52 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/why-choose",
+    "version": "1.0.0",
+    "title": "Zentra Why Choose Grid",
+    "category": "widgets",
+    "icon": "grid-view",
+    "description": "A grid of feature cards with images, titles, and descriptions.",
+    "attributes": {
+        "sectionTitle": {
+            "type": "string",
+            "default": "Why Choose Zentra"
+        },
+        "cards": {
+            "type": "array",
+            "default": [
+                {
+                    "image": "/wp-content/uploads/2026/02/open-digital-bank-account-online-scaled.webp",
+                    "title": "Smart Digital Banking",
+                    "description": "Manage accounts, transfers, and payments in one intuitive platform.",
+                    "alt": "Smart Digital Banking Interface"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/secure-digital-banking-platform-dashboard-scaled.webp",
+                    "title": "Security First",
+                    "description": "Bank-level encryption and advanced protection keep your money and data safe.",
+                    "alt": "Secure Digital Banking Platform"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/instant-money-transfer-mobile-app.webp",
+                    "title": "Security First",
+                    "description": "Open accounts, send money, and monitor transactions instantly.",
+                    "alt": "Instant Money Transfer App"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/modern-banking-staff.webp",
+                    "title": "Customer-Centered Innovation",
+                    "description": "We continuously improve our services based on real user needs.",
+                    "alt": "Modern Banking Team"
+                }
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

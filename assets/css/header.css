@@ -1,0 +1,195 @@
+.zentra-header-wrapper {
+    width: 100%;
+    padding: 20px 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    border: none !important;
+    box-shadow: none !important;
+    background: #132840 !important;
+    transition: background 0.3s ease;
+}
+
+
+
+
+.header-left {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.header-left .wp-block-site-logo {
+    line-height: 0;
+}
+
+.header-left .custom-logo-link {
+    display: block;
+    line-height: 0;
+}
+
+.header-left .custom-logo {
+    max-height: 50px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.header-left .custom-logo-link:hover img {
+    transform: scale(1.05);
+}
+
+.header-left .wp-block-site-title a {
+    color: var(--wp--preset--color--white) !important;
+    text-decoration: none;
+    margin-left: 15px;
+    font-family: var(--wp--preset--font-family--poppins);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.header-left .wp-block-site-title a:hover {
+    color: var(--wp--preset--color--lemon) !important;
+}
+
+.header-middle {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.header-right {
+    flex: 0 0 auto;
+}
+
+/* Navigation Links */
+.header-middle .wp-block-navigation .wp-block-navigation-item a {
+    font-family: var(--wp--preset--font-family--poppins);
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.header-middle .wp-block-navigation .wp-block-navigation-item a:hover {
+    color: var(--wp--preset--color--lemon) !important;
+}
+
+/* Mobile Actions inside Menu */
+.mobile-nav-actions {
+    display: none;
+    margin-top: 2rem;
+}
+
+/* Burger Toggle Styles */
+.mobile-menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 30px;
+    height: 24px;
+    position: relative;
+    padding: 0;
+    margin-left: 20px;
+    z-index: 1001;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 3px;
+    position: absolute;
+    transition: all 0.3s cubic-bezier(0.1, 0, 0.1, 1);
+}
+
+.mobile-menu-toggle span:nth-child(1) {
+    top: 0;
+}
+
+.mobile-menu-toggle span:nth-child(2) {
+    top: 10px;
+}
+
+.mobile-menu-toggle span:nth-child(3) {
+    top: 20px;
+}
+
+/* Active Toggle Amination */
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(7px, 7px);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+
+@media (max-width: 1024px) {
+    .header-middle {
+        display: none;
+        /* Hide default nav on tablet/mobile */
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background-color: #132840;
+        /* Navy background */
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 100px 40px;
+        transition: right 0.4s ease;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .header-middle.active {
+        display: flex;
+        right: 0;
+    }
+
+    .header-middle .wp-block-navigation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-middle .wp-block-navigation div {
+        flex-direction: column;
+        gap: 1.5rem !important;
+    }
+
+    .header-middle .wp-block-navigation-item a {
+        font-size: 22px;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .mobile-nav-actions {
+        display: block;
+    }
+
+    .desktop-actions .wp-block-button:last-child {
+        display: none;
+        /* Hide login btn in header, kept it in side menu */
+    }
+}
+
+@media (max-width: 768px) {
+    .zentra-header-wrapper {
+        padding: 15px 20px;
+    }
+
+    .desktop-actions {
+        display: none !important;
+        /* Hide search and user on small mobile to save space */
+    }
+}

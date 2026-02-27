@@ -1,0 +1,179 @@
+.z-office-block {
+    width: 100%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.z-help-card,
+.z-address-card {
+    background: #ffffff;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Blue triangle accent - reusing from contact-section */
+.z-card-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35px;
+    height: 35px;
+    background: #008BFF;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+    z-index: 2;
+}
+
+/* Help Card Styles */
+.z-help-card {
+    padding: 40px 60px;
+}
+
+.z-help-content-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.z-help-title {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 38px;
+    font-weight: 700;
+    color: #0089FF;
+    text-align: left;
+}
+
+.z-help-desc {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 18px;
+    color: #222;
+    text-align: center;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.z-btn-yellow {
+    display: inline-block;
+    background: #E4FF30;
+    color: #0F3460;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.z-btn-yellow:hover {
+    background: #0F3460;
+    color: #E4FF30;
+    transform: translateY(-2px);
+}
+
+/* Address Card Styles */
+.z-address-flex {
+    display: flex;
+}
+
+.z-address-info {
+    flex: 1;
+    padding: 50px 60px;
+    flex-direction: column;
+    align-items: start;
+}
+
+.z-address-title {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 38px;
+    font-weight: 700;
+    color: #0089FF;
+    margin: 0 0 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.z-pin-icon {
+    font-size: 28px;
+}
+
+.z-office-name {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin: 0 0 25px 0;
+    text-align: left;
+}
+
+.z-address-details p {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 18px;
+    color: #222;
+    line-height: 1.4;
+    margin: 0 0 5px 0;
+    text-align: left;
+}
+
+.z-address-map {
+    flex: 1;
+    min-height: 350px;
+}
+
+.z-address-map img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.z-help-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Tablet / Mobile */
+@media (max-width: 1024px) {
+    .z-help-content-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .z-address-flex {
+        flex-direction: column;
+    }
+
+    .z-address-map {
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .z-help-card,
+    .z-address-info {
+        padding: 40px 30px;
+    }
+
+    .z-help-title,
+    .z-address-title {
+        font-size: 28px;
+    }
+
+    .z-help-desc,
+    .z-address-details p {
+        font-size: 16px;
+    }
+}

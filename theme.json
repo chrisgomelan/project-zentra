@@ -1,0 +1,58 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "color": "#E4FF30",
+                    "name": "Zentra Lemon",
+                    "slug": "lemon"
+                },
+                {
+                    "color": "#0F3460",
+                    "name": "Zentra Navy",
+                    "slug": "navy"
+                },
+                {
+                    "color": "#FFFFF4",
+                    "name": "Zentra Off-White",
+                    "slug": "off-white"
+                },
+                {
+                    "color": "#FFFFFF",
+                    "name": "White",
+                    "slug": "white"
+                },
+                {
+                    "color": "#000000",
+                    "name": "Black",
+                    "slug": "black"
+                },
+                {
+                    "color": "#008BFF",
+                    "name": "Blue-Banner",
+                    "slug": "blue-banner"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "Inter, sans-serif",
+                    "name": "Inter",
+                    "slug": "inter"
+                },
+                {
+                    "fontFamily": "Poppins, sans-serif",
+                    "name": "Poppins",
+                    "slug": "poppins"
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "1140px",
+            "wideSize": "1320px"
+        }
+    }
+}

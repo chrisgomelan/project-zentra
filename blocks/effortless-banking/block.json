@@ -1,0 +1,60 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/effortless-banking",
+    "version": "1.0.0",
+    "title": "Zentra Effortless Banking",
+    "category": "widgets",
+    "icon": "performance",
+    "description": "Interactive banking features section with side image.",
+    "attributes": {
+        "sectionTitle": {
+            "type": "string",
+            "default": "Banking Made Effortless"
+        },
+        "mainTitle": {
+            "type": "string",
+            "default": "Easy and Smart Banking"
+        },
+        "description": {
+            "type": "string",
+            "default": "Control your finances from one intuitive dashboard."
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "Try the Demo"
+        },
+        "buttonLink": {
+            "type": "string",
+            "default": "#"
+        },
+        "buttonStyle": {
+            "type": "string",
+            "default": "primary"
+        },
+        "mainImage": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/02/effortless-banking-man.webp"
+        },
+        "mainImageAlt": {
+            "type": "string",
+            "default": "Modern Banking Professional"
+        },
+        "features": {
+            "type": "array",
+            "default": [
+                "Balance overview",
+                "Spending breakdown chart",
+                "Recent transactions",
+                "Quick actions"
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

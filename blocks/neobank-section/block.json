@@ -1,0 +1,167 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/neobank-section",
+    "version": "1.0.0",
+    "title": "Neobank Slider Section",
+    "category": "featured",
+    "icon": "bank",
+    "description": "Dynamic Neobank Feature Slider",
+    "attributes": {
+        "sectionTitle": {
+            "type": "string",
+            "default": "Everything You Need for Smart Banking"
+        },
+        "sectionDescription": {
+            "type": "string",
+            "default": ""
+        },
+        "journeyTitle": {
+            "type": "string",
+            "default": "Start Your Digital Banking Journey"
+        },
+        "journeyDescription": {
+            "type": "string",
+            "default": "Everything you need to open, fund, and manage your account in just a few steps"
+        },
+        "securitySlidesDescription": {
+            "type": "string",
+            "default": ""
+        },
+        "securitySlidesTitle": {
+            "type": "string",
+            "default": "Security You Can Trust"
+        },
+        "journeyCards": {
+            "type": "array",
+            "default": [
+                {
+                    "image": "/wp-content/uploads/2026/02/journey1.webp",
+                    "title": "New to Digital Banking?",
+                    "description": "Open your account in minutes with secure online verification.",
+                    "buttonText": "Open Account",
+                    "buttonLink": "#",
+                    "alt": "New Account Verification"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/journey2.webp",
+                    "title": "Ready to Add Funds?",
+                    "description": "Deposit money easily via bank transfer or digital payment channels.",
+                    "buttonText": "Add Funds",
+                    "buttonLink": "#",
+                    "alt": "Add Funds to Account"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/journey3.webp",
+                    "title": "Need Better Money Control?",
+                    "description": "Track spending, manage budgets, and monitor transactions instantly.",
+                    "buttonText": "View Dashboard",
+                    "buttonLink": "#",
+                    "alt": "Digital Banking Dashboard"
+                },
+                {
+                    "image": "/wp-content/uploads/2026/02/journey4.webp",
+                    "title": "Ready to Start Banking?",
+                    "description": "Send money, pay bills, and manage finances anytime, anywhere.",
+                    "alt": "Mobile Banking Overview",
+                    "buttons": [
+                        {
+                            "text": "Get Started",
+                            "link": "#",
+                            "type": "primary"
+                        },
+                        {
+                            "text": "Learn More",
+                            "link": "#",
+                            "type": "secondary"
+                        }
+                    ]
+                }
+            ]
+        },
+        "features": {
+            "type": "array",
+            "default": [
+                {
+                    "id": "f-slide-1",
+                    "badge": "Smart Digital Banking",
+                    "image": {
+                        "src": "/wp-content/uploads/2026/02/slide1-e1771918164952.webp",
+                        "alt": "Smart Digital Banking"
+                    },
+                    "points": [
+                        "Digital debit card",
+                        "Instant account creation",
+                        "Real-time transaction tracking"
+                    ]
+                },
+                {
+                    "id": "f-slide-2",
+                    "badge": "Instant Money Transfers",
+                    "image": {
+                        "src": "/wp-content/uploads/2026/02/slide2.webp",
+                        "alt": "Secure Payments"
+                    },
+                    "points": [
+                        "QR or phone transfers",
+                        "Local and international transfers",
+                        "Send and receive money instant"
+                    ]
+                },
+                {
+                    "id": "f-slide-3",
+                    "badge": "Secure Transactions",
+                    "image": {
+                        "src": "/wp-content/uploads/2026/02/slide3.webp",
+                        "alt": "Smart Savings"
+                    },
+                    "points": [
+                        "Biometric login",
+                        "Fraud monitoring",
+                        "Encrypted transactions"
+                    ]
+                }
+            ]
+        },
+        "securitySlides": {
+            "type": "array",
+            "default": [
+                {
+                    "title": "Bank-level encryption",
+                    "desc1": "Your data and transactions are protected using advanced encryption standards trusted by global financial institutions.",
+                    "desc2": "This ensures sensitive information remains secure during transfers and storage.",
+                    "img": "/wp-content/uploads/2026/02/zentra-feature-1.webp",
+                    "alt": "Data Encryption Security"
+                },
+                {
+                    "title": "Two-factor authentication",
+                    "desc1": "Adds an extra layer of security by requiring a second verification step during login or transactions.",
+                    "desc2": "This helps prevent unauthorized access even if passwowrd are compromised.",
+                    "img": "/wp-content/uploads/2026/02/zentra-feature-2.webp",
+                    "alt": "Two-Factor Authentication"
+                },
+                {
+                    "title": "Fraud detection systems",
+                    "desc1": "Real-time monitoring systems detect suspicious activity and unusual transaction behavior instantly.",
+                    "desc2": "Potential threats are flagged early to protect users from fraud and financial loss.",
+                    "img": "/wp-content/uploads/2026/02/zentra-feature-3.webp",
+                    "alt": "Fraud Detection System"
+                },
+                {
+                    "title": "Account activity monitoring",
+                    "desc1": "Users receive real-time alerts and visibility into account actions and transaction history.",
+                    "desc2": "This allows quick response to any unauthorized or users activity.",
+                    "img": "/wp-content/uploads/2026/02/zentra-feature-4.webp",
+                    "alt": "Account Activity Alerts"
+                }
+            ]
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

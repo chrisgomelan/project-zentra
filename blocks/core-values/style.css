@@ -1,0 +1,71 @@
+.z-core-values {
+    width: 100%;
+    margin-top: 40px;
+}
+
+.z-core-values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.z-core-values-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 50px 30px;
+    text-align: center;
+    box-shadow: 0 15px 46.4px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 250px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.z-core-values-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.z-core-values-card-title {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 32px;
+    font-weight: 500;
+    color: #008BFF;
+    margin: 0 0 15px 0;
+    line-height: 1.2;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.z-core-values-card-description {
+    font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
+    font-size: 32px;
+    font-weight: 400;
+    color: #222222;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 80%;
+}
+
+@media (max-width: 768px) {
+    .z-core-values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .z-core-values-card {
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    .z-core-values-card-title {
+        font-size: 22px;
+    }
+
+    .z-core-values-card-description {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,63 @@
+<!-- Preloader -->
+<div id="zentra-preloader">
+    <div class="loader-container">
+        <img src="/wp-content/themes/child-zentra/assets/images/logo.webp" alt="Zentra Logo" class="loader-logo">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Loading Zentra...</p>
+    </div>
+</div>
+
+<!-- wp:group {"tagName":"header","className":"zentra-header-wrapper","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<header class="wp-block-group zentra-header-wrapper d-flex justify-content-between align-items-center">
+    <div class="header-left d-flex align-items-center">
+        <a href="/" class="custom-logo-link">
+            <img src="/wp-content/themes/child-zentra/assets/images/logo.webp" class="custom-logo" alt="Zentra Logo">
+        </a>
+    </div>
+
+    <div class="header-middle" id="zentra-nav-container">
+        <!-- wp:navigation {"layout":{"type":"flex","justifyContent":"space-between"},"style":{"spacing":{"blockGap":"2rem"},"color":{"text":"var(--wp--preset--color--white)"}}} /-->
+
+        <!-- Mobile Actions (will show only inside mobile menu) -->
+        <div class="mobile-nav-actions">
+            <a href="/wp-login.php" class="z-btn z-btn-primary">Login</a>
+        </div>
+    </div>
+
+    <div class="header-right d-flex align-items-center">
+        <!-- wp:buttons {"className":"desktop-actions"} -->
+        <div class="wp-block-buttons desktop-actions">
+            <!-- wp:button -->
+            <div class="wp-block-button"><a
+                    class="wp-block-button__link wp-element-button p-0 bg-transparent border-0 has-white-color"
+                    href="#"><i class="fa-solid fa-magnifying-glass" style="font-size: 20px;"></i></a></div>
+            <!-- /wp:button -->
+
+            <!-- wp:button -->
+            <div class="wp-block-button"><a
+                    class="wp-block-button__link wp-element-button p-0 bg-transparent border-0 ms-4 has-white-color"
+                    href="#"><i class="fa-solid fa-user" style="font-size: 20px;"></i></a></div>
+            <!-- /wp:button -->
+
+            <!-- wp:button -->
+            <div class="wp-block-button"><a
+                    class="login-btn wp-block-button__link wp-element-button ms-4 text-uppercase"
+                    href="/wp-login.php">Login</a></div>
+            <!-- /wp:button -->
+        </div>
+        <!-- /wp:buttons -->
+
+        <!-- Mobile Burger -->
+        <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+<!-- /wp:group -->
+
+<!-- Scroll to Top Button -->
+<button id="zentra-scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>

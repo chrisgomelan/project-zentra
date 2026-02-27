@@ -1,0 +1,50 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/info-box",
+    "version": "1.0.0",
+    "title": "Zentra Info Box",
+    "category": "widgets",
+    "icon": "text",
+    "description": "A heading with a blue triangle icon and an optional description.",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Our Story"
+        },
+        "titleColor": {
+            "type": "string",
+            "default": "#000000"
+        },
+        "titleSize": {
+            "type": "string",
+            "default": "24px"
+        },
+        "description": {
+            "type": "array",
+            "default": [
+                "",
+                ""
+            ]
+        },
+        "descriptionColor": {
+            "type": "string",
+            "default": "#222222"
+        },
+        "descriptionSize": {
+            "type": "string",
+            "default": "18px"
+        },
+        "showLine": {
+            "type": "boolean",
+            "default": false
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

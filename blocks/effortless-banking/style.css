@@ -1,0 +1,176 @@
+.z-effortless-section {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    overflow: hidden;
+    font-family: var(--wp--preset-font-family--poppins);
+    background: linear-gradient(to bottom, #FFFFFF 0%, #008BFF 100%);
+    padding-top: 5rem;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.z-effortless-inner {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 0 7rem;
+    position: relative;
+    z-index: 1;
+}
+
+.z-effortless-top-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #362F4F;
+    margin-bottom: 60px;
+    letter-spacing: -0.02em;
+}
+
+.z-effortless-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Media / Left Side */
+.z-effortless-media {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.z-feature-text {
+    font-size: 24px;
+    font-weight: 600;
+    color: #362F4F;
+}
+
+.z-effortless-circle {
+    position: absolute;
+    width: 704px;
+    height: 704px;
+    background: #FFB300;
+    border-radius: 50%;
+    z-index: -1;
+    left: -8rem;
+}
+
+.z-effortless-man {
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+    /* Negative margin to push it a bit left if needed */
+    margin-left: -50px;
+    display: block;
+}
+
+/* Content / Right Side */
+.z-effortless-content {
+    flex: 1;
+    max-width: 500px;
+    padding: 4rem 0;
+}
+
+.z-effortless-main-title {
+    font-size: 36px;
+    font-weight: 600;
+    color: #362F4F;
+    margin-bottom: 15px;
+}
+
+.z-effortless-divider {
+    border: 0;
+    height: 1.5px;
+    background: #132840;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+.z-effortless-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+}
+
+.z-effortless-features li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #132840;
+}
+
+.z-feature-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.z-effortless-description {
+    font-size: 24px;
+    font-weight: 600;
+    color: #362F4F;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Button Styling */
+.z-effortless-btn-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+/* Button sizing handled by global style.css but can be adjusted here if needed */
+.z-effortless-btn-wrapper .z-btn-primary,
+.z-effortless-btn-wrapper .z-btn-secondary {
+    min-width: 220px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+
+
+    .z-effortless-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .z-effortless-media {
+        order: 1;
+    }
+
+    .z-effortless-content {
+        order: 2;
+        max-width: 100%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .z-effortless-features {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .z-effortless-btn-wrapper {
+        justify-content: center;
+    }
+
+    .z-effortless-circle {
+        width: 300px;
+        height: 300px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .z-effortless-man {
+        max-width: 100%;
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/scroll-reveal",
+    "version": "1.0.0",
+    "title": "Scroll Reveal Wrapper",
+    "category": "design",
+    "icon": "visibility",
+    "description": "Wraps any block in a scroll-triggered reveal animation.",
+    "attributes": {
+        "animation": {
+            "type": "string",
+            "default": "fade-up"
+        },
+        "delay": {
+            "type": "string",
+            "default": "0"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true,
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "textdomain": "child-zentra",
+    "render": "file:./render.php"
+}

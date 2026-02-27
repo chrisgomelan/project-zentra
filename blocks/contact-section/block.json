@@ -1,0 +1,31 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/contact-section",
+    "version": "1.0.0",
+    "title": "Zentra Contact Section",
+    "category": "widgets",
+    "icon": "email-alt",
+    "description": "A contact section with a form and contact methods in two columns.",
+    "attributes": {
+        "formTitle": {
+            "type": "string",
+            "default": "Send Us a Message"
+        },
+        "formSubtitle": {
+            "type": "string",
+            "default": "Fill out the form below and our team will get back to you shortly."
+        },
+        "methodsTitle": {
+            "type": "string",
+            "default": "Contact Methods"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

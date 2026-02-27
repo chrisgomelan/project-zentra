@@ -1,0 +1,44 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/about-banner",
+    "version": "1.0.0",
+    "title": "Zentra About Banner",
+    "category": "widgets",
+    "icon": "art",
+    "description": "A top banner with blob background effects and logo placeholder.",
+    "attributes": {
+        "logo_url": {
+            "type": "string",
+            "default": "/wp-content/themes/child-zentra/assets/images/logo.webp"
+        },
+        "logoAlt": {
+            "type": "string",
+            "default": "Zentra Logo"
+        },
+        "tagline": {
+            "type": "string",
+            "default": "Secure Banking for a Digital World"
+        },
+        "title": {
+            "type": "string",
+            "default": "Banking, Reimagined for the Digital Generation"
+        },
+        "description": {
+            "type": "string",
+            "default": "Zentra is a modern digital banking platform built to make managing money simpler, faster, and more secure for everyone. We combine advanced financial technology with intuitive design to deliver banking services that fit today’s digital lifestyle."
+        },
+        "mission": {
+            "type": "string",
+            "default": "Our mission is to give people full control of their finances through a seamless, secure, and accessible banking experience — anytime, anywhere."
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true,
+        "innerBlocks": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

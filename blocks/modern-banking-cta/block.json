@@ -1,0 +1,59 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/modern-banking-cta",
+    "version": "1.0.0",
+    "title": "Zentra Modern Banking CTA",
+    "category": "widgets",
+    "icon": "megaphone",
+    "description": "Call to action banner with title, buttons and side image.",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Start your Modern Banking Now. Work Hard, Save Hard."
+        },
+        "mainButtonText": {
+            "type": "string",
+            "default": "Open Account"
+        },
+        "mainButtonLink": {
+            "type": "string",
+            "default": "#"
+        },
+        "mainButtonStyle": {
+            "type": "string",
+            "default": "primary"
+        },
+        "showSecondaryButton": {
+            "type": "boolean",
+            "default": false
+        },
+        "secondaryButtonText": {
+            "type": "string",
+            "default": "Learn More"
+        },
+        "secondaryButtonLink": {
+            "type": "string",
+            "default": "#"
+        },
+        "secondaryButtonStyle": {
+            "type": "string",
+            "default": "secondary"
+        },
+        "sideImage": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/02/modern-banking-man.webp"
+        },
+        "sideImageAlt": {
+            "type": "string",
+            "default": "Modern Banking"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

@@ -1,0 +1,55 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/office-address",
+    "version": "1.0.0",
+    "title": "Zentra Office Address",
+    "category": "widgets",
+    "icon": "location-alt",
+    "description": "Quick help and office address section for the contact page.",
+    "attributes": {
+        "helpTitle": {
+            "type": "string",
+            "default": "Need Quick Answers?"
+        },
+        "helpDesc": {
+            "type": "string",
+            "default": "Visit our Help Center to find answers to common questions and guides on using Zentra services."
+        },
+        "helpBtnText": {
+            "type": "string",
+            "default": "Visit Help Center"
+        },
+        "helpBtnLink": {
+            "type": "string",
+            "default": "#"
+        },
+        "addressTitle": {
+            "type": "string",
+            "default": "Office Address"
+        },
+        "officeName": {
+            "type": "string",
+            "default": "Head Office"
+        },
+        "addressLines": {
+            "type": "array",
+            "default": [
+                "Zentra Digital Bank",
+                "1234, Sesame Street, Jan lang sa Makati.",
+                "Metro Manila, Philippines"
+            ]
+        },
+        "mapImage": {
+            "type": "string",
+            "default": "/wp-content/themes/child-zentra/assets/images/placeholder-map.webp"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

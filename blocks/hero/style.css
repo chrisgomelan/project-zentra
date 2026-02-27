@@ -1,0 +1,561 @@
+/* ==============================================
+   ZENTRA HERO SLIDER
+   ============================================== */
+
+.z-side-image {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 35%;
+    max-width: 550px;
+    height: 85%;
+    object-fit: contain;
+    object-position: right bottom;
+    z-index: 101;
+    /* Above the ::before/::after panels which are usually z-index 100 */
+    pointer-events: none;
+}
+
+.zentra-hero-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 900px;
+    /* Increased to allow more room for zoomed text */
+    overflow: hidden;
+    font-family: 'Inter', 'Roboto', sans-serif;
+    box-sizing: border-box;
+}
+
+.zentra-hero-wrapper input[type="radio"] {
+    display: none;
+}
+
+.zentra-slides-track {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.zentra-slide {
+    width: 33.333%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* Changed to column to support flow-based bottom pinning */
+    align-items: flex-start;
+    justify-content: flex-start;
+    opacity: 0;
+    transition: opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+
+#z-slide-1:checked~.zentra-slides-track {
+    transform: translateX(0%);
+}
+
+#z-slide-2:checked~.zentra-slides-track {
+    transform: translateX(-33.333%);
+}
+
+#z-slide-3:checked~.zentra-slides-track {
+    transform: translateX(-66.666%);
+}
+
+#z-slide-1:checked~.zentra-slides-track .zentra-slide:nth-child(1),
+#z-slide-2:checked~.zentra-slides-track .zentra-slide:nth-child(2),
+#z-slide-3:checked~.zentra-slides-track .zentra-slide:nth-child(3) {
+    opacity: 1;
+}
+
+.z-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center top;
+    z-index: 1;
+}
+
+.z-curve-overlay {
+    position: absolute;
+    top: -10%;
+    left: -15%;
+    width: 75%;
+    height: 120%;
+    background: radial-gradient(circle at 20% 20%, rgba(212, 242, 52, 0.8) 0%, #0d6efd 35%, #0d6efd 100%);
+    border-radius: 0 50% 50% 0;
+    z-index: 2;
+}
+
+.z-content {
+    position: relative;
+    z-index: 3;
+    padding-left: 5%;
+    padding-top: 120px;
+    /* Restored for clearing navbar */
+    max-width: 1100px;
+    /* Kept for 90px font usage */
+    color: #ffffff;
+}
+
+
+.z-content h1 {
+    font-size: 90px;
+    font-weight: 600;
+    line-height: 1.1;
+    /* Tight spacing like the screenshot */
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-family: var(--bs-font-sans-serif);
+    letter-spacing: -1px;
+}
+
+.z-description {
+    font-size: clamp(16px, 2.5vw, 36px);
+    /* Fluid typography */
+    font-weight: 600;
+    font-family: var(--bs-font-sans-serif);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    max-width: 650px;
+}
+
+
+.z-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.z-buttons .wp-block-button__link {
+    transition: all 0.3s ease !important;
+}
+
+.z-buttons .wp-block-button__link:hover {
+    transform: translateY(-2px) scale(1.03);
+}
+
+.z-bottom-features {
+    position: relative;
+    margin-top: auto;
+    margin-bottom: 110px;
+    /* Increased to stay clear of dots */
+    z-index: 3;
+    display: flex;
+    flex-wrap: wrap;
+    /* Handle wrapping when zoomed */
+    width: 100%;
+    justify-content: center;
+    padding: 1rem 2rem;
+    gap: 20px 40px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+.z-dots-container {
+    position: absolute;
+    /* Lock to the wrapper base */
+    bottom: 40px;
+    left: 8%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+}
+
+
+.z-dots-container label {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-color: #DBDBDB;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#z-slide-1:checked~.z-dots-container label[for="z-slide-1"],
+#z-slide-2:checked~.z-dots-container label[for="z-slide-2"],
+#z-slide-3:checked~.z-dots-container label[for="z-slide-3"] {
+    width: 35px;
+    background-color: #132840;
+    border-radius: 10px;
+}
+
+/* Slide 2 */
+.zentra-slide:nth-child(2) {
+    background-color: #ffffff;
+}
+
+.zentra-slide:nth-child(2) .z-bg-image {
+    display: none;
+}
+
+.zentra-slide:nth-child(2) .z-curve-overlay {
+    display: none;
+}
+
+.zentra-slide:nth-child(2)::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background-color: #F5A623;
+    background-size: 550px;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    z-index: 100;
+    border-radius: 30% 0 0 0;
+}
+
+.zentra-slide:nth-child(2)::after {
+    content: '';
+    position: absolute;
+    top: -15%;
+    left: -5rem;
+    width: 35%;
+    height: 65%;
+    background: radial-gradient(circle, #4db8ff 0%, #1a8cff 50%, transparent 75%);
+    border-radius: 50%;
+    filter: blur(20px);
+    opacity: 0.75;
+    z-index: 1;
+}
+
+.zentra-slide:nth-child(2) .z-content,
+.zentra-slide:nth-child(3) .z-content {
+    position: relative;
+    z-index: 3;
+    color: #132840;
+    max-width: 55%;
+    padding-left: 8%;
+}
+
+.zentra-slide:nth-child(2) .z-content h1,
+.zentra-slide:nth-child(3) .z-content h1 {
+    color: #132840;
+    font-size: clamp(40px, 8vw, 90px);
+    line-height: 100%;
+    font-weight: 600;
+    font-family: var(--bs-font-sans-serif);
+}
+
+.zentra-slide:nth-child(2) .z-description,
+.zentra-slide:nth-child(3) .z-description {
+    font-size: clamp(16px, 2.5vw, 36px);
+    font-weight: 600;
+    font-family: var(--bs-font-sans-serif);
+}
+
+
+.zentra-slide:nth-child(2) .is-style-zentra-secondary .wp-block-button__link,
+.zentra-slide:nth-child(3) .is-style-zentra-secondary .wp-block-button__link {
+    border: 2px solid #132840 !important;
+    color: #132840 !important;
+    background-color: transparent !important;
+}
+
+.zentra-slide:nth-child(2) .is-style-zentra-secondary .wp-block-button__link:hover,
+.zentra-slide:nth-child(3) .is-style-zentra-secondary .wp-block-button__link:hover {
+    background-color: #f0f0f0 !important;
+    color: #132840 !important;
+}
+
+.zentra-slide:nth-child(2) .z-bottom-features,
+.zentra-slide:nth-child(3) .z-bottom-features {
+    color: #132840;
+    justify-content: flex-start;
+    padding-left: 8%;
+    font-size: 20px;
+}
+
+.z-blob-bottomright {
+    position: absolute;
+    bottom: -20%;
+    right: 25%;
+    width: 30%;
+    height: 60%;
+    background: radial-gradient(circle, #1a8cff 0%, #0066cc 60%, transparent 80%);
+    border-radius: 50%;
+    filter: blur(25px);
+    opacity: 0.7;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Slide 3 */
+.zentra-slide:nth-child(3) {
+    background-color: #ffffff;
+}
+
+/* TOP-RIGHT blue diagonal shape */
+.zentra-slide:nth-child(3)::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 60%;
+    background-color: #1a8cff;
+    clip-path: polygon(20% 0%, 100% 0%, 100% 60%, 60% 30%);
+    z-index: 1;
+}
+
+/* BOTTOM-LEFT blue diagonal shape */
+.zentra-slide:nth-child(3)::after {
+    content: '';
+    position: absolute;
+    bottom: -5rem;
+    left: 0;
+    width: 25%;
+    height: 40%;
+    background-color: #1a8cff;
+    clip-path: polygon(0% 0%, 100% 100%, 0% 100%);
+    z-index: 1;
+}
+
+
+.zentra-slide:nth-child(3) .z-bg-image {
+    display: none;
+}
+
+.zentra-slide:nth-child(3) .z-curve-overlay {
+    display: none;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .z-blob-bottomright {
+        display: none;
+    }
+
+    .z-side-image {
+        width: 35%;
+        max-width: 450px;
+        height: 70%;
+    }
+
+    .z-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        text-align: center;
+        /* Center text alignment */
+        padding-left: 0;
+        /* Remove the 8% left offset */
+        margin: 0 auto;
+        /* Ensure container is centered */
+        padding-top: 130px;
+        /* Space for fixed header on tablet/large mobile zoom */
+    }
+
+
+
+    .z-content h1 {
+        font-size: 56px;
+    }
+
+    .z-content p {
+        font-size: 20px;
+    }
+
+    .z-btn {
+        font-size: 16px !important;
+        padding: 10px 22px !important;
+    }
+
+    .z-curve-overlay {
+        width: 85%;
+        left: -20%;
+        background: none;
+    }
+
+    .z-bg-image {
+        /* Restored background image for mobile/tablet */
+        opacity: 1;
+        /* Slight fade to ensure text readability on smaller screens */
+    }
+
+
+    .z-bottom-features {
+        display: none;
+    }
+
+    .zentra-slide:nth-child(2) {
+        background-color: #E6E6E6 !important;
+    }
+
+    .zentra-slide:nth-child(2)::before {
+        display: none;
+    }
+
+    .zentra-slide:nth-child(2) .z-content {
+        max-width: 75%;
+        padding-left: 0;
+        /* Remove specific slide offset */
+        z-index: 3;
+    }
+
+
+    .zentra-slide:nth-child(2) .z-content h1 {
+        font-size: 48px;
+    }
+
+    .zentra-slide:nth-child(3) {
+        background-color: #ffffff !important;
+    }
+
+    .zentra-slide:nth-child(3) .z-bg-image {
+        display: none !important;
+    }
+
+
+    .zentra-slide:nth-child(3) .z-content {
+        max-width: 80%;
+        padding-left: 0;
+        /* Remove specific slide offset */
+        z-index: 3;
+    }
+
+
+    .zentra-slide:nth-child(3) .z-content h1 {
+        font-size: 48px;
+        color: #132840;
+    }
+
+    .zentra-slide:nth-child(3) .z-content p {
+        font-size: 20px;
+        color: #132840;
+    }
+
+    .z-btn-primary:hover,
+    a.z-btn.z-btn-primary:hover {
+        font-size: 17px !important;
+        transform: translateY(-1px) scale(1.015) !important;
+    }
+
+    .z-btn.z-btn-secondary:hover,
+    a.z-btn.z-btn-secondary:hover {
+        font-size: 17px !important;
+        transform: translateY(-1px) scale(1.015) !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .zentra-hero-wrapper {
+        height: 700px;
+    }
+
+    .zentra-slide {
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 30px;
+        /* Reduced padding to lift content */
+    }
+
+    .z-curve-overlay {
+        background: none;
+    }
+
+    .z-content {
+        padding: 0 20px;
+        padding-left: 0;
+        /* Forced reset for mobile */
+        padding-top: 100px;
+        /* Space for fixed header on mobile */
+        text-align: center;
+        max-width: 100%;
+        margin: 20px auto 0 auto;
+    }
+
+
+
+    .z-content h1 {
+        font-size: 36px;
+    }
+
+    .z-content p {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .z-btn {
+        font-size: 14px !important;
+        padding: 10px 18px !important;
+    }
+
+    .z-buttons {
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .z-side-image {
+        display: none !important;
+    }
+
+    .z-dots-container {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .zentra-hero-wrapper {
+        height: 600px;
+    }
+
+    .z-content h1 {
+        font-size: 28px;
+    }
+
+    .z-content p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .z-btn {
+        font-size: 12px !important;
+        padding: 8px 16px !important;
+    }
+
+    .zentra-slide:nth-child(2) .z-content h1 {
+        font-size: 26px;
+    }
+
+    .zentra-slide:nth-child(3) .z-content h1 {
+        font-size: 26px;
+    }
+
+    .z-side-image {
+        height: 200px;
+        width: 90%;
+    }
+
+    .z-btn-primary:hover,
+    a.z-btn.z-btn-primary:hover {
+        font-size: 12px !important;
+        transform: none !important;
+    }
+
+    .z-btn.z-btn-secondary:hover,
+    a.z-btn.z-btn-secondary:hover {
+        font-size: 12px !important;
+        transform: none !important;
+    }
+}

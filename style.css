@@ -1,0 +1,362 @@
+/*
+Theme Name: project-zentra-gomelan
+Theme URI: 
+Author: Christian Gomelan
+Author URI: 
+Description: A child theme for project-zentra.
+Requires at least: 6.7
+Tested up to: 6.9
+Requires PHP: 7.2
+Template: twentytwentyfive
+Version: 1.0
+*/
+
+:root {
+    --bs-font-sans-serif: 'Inter', sans-serif;
+    --font-heading: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--bs-font-sans-serif);
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+/* Remove WordPress Block Gaps between these specific sections */
+.z-effortless-section,
+.z-fits-section,
+.z-cta-section,
+.z-reveal,
+.wp-site-blocks>.z-reveal {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-block-start: 0 !important;
+    margin-block-end: 0 !important;
+}
+
+.z-reveal {
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    font-family: var(--font-heading);
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Header styles moved to assets/css/header.css */
+
+/* Offset floating header when admin bar is visible */
+.admin-bar .zentra-header-wrapper {
+    top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+    .admin-bar .zentra-header-wrapper {
+        top: 46px;
+    }
+}
+
+
+/* Remove default top margin from main content area so hero sits flush */
+main.wp-block-group,
+.wp-block-group[style*="margin-top"],
+.wp-site-blocks>*:first-child,
+.wp-site-blocks,
+header+*,
+.wp-block-template-part+*,
+.is-layout-flow>*+*,
+.is-layout-constrained>*+* {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Explicitly target the site content area to prevent gaps */
+.wp-site-blocks,
+.wp-block-group.is-layout-constrained,
+main.wp-block-group {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* Clear any margins from the last block in the content area */
+.wp-site-blocks>*:last-child,
+main>*:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Explicitly target the slider wrapper margin in case WP wraps it */
+.zentra-hero-wrapper {
+    margin-top: 0 !important;
+}
+
+
+.wp-block-navigation ul {
+    gap: 4rem !important;
+}
+
+/* Prevent layout jump when font-weight changes on hover */
+.wp-block-navigation li a {
+    color: var(--wp--preset--color--white) !important;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    text-transform: uppercase;
+    font-family: var(--bs-font-sans-serif)
+}
+
+
+/* Invisible pseudo-element holding bold text width to reserve space */
+.wp-block-navigation li a::after {
+    display: block;
+    content: attr(title);
+    font-weight: 600;
+    height: 1px;
+    color: transparent;
+    overflow: hidden;
+    visibility: hidden;
+}
+
+.wp-block-navigation li a:hover,
+.wp-block-navigation li.current-menu-item>a,
+.wp-block-navigation li.current_page_item>a {
+    color: var(--wp--preset--color--lemon) !important;
+    font-weight: 600 !important;
+}
+
+
+.wp-block-navigation li a:active,
+.wp-block-navigation li a:focus {
+    color: var(--wp--preset--color--lemon) !important;
+}
+
+/* Hero styles moved to /blocks/hero/hero.css */
+
+/* Zentra Primary (Lemon) */
+.wp-block-button.is-style-zentra-primary .wp-block-button__link,
+.z-btn-primary {
+    background-color: #E4FF30 !important;
+    color: #0F3460 !important;
+    border: none !important;
+    border-radius: 7px !important;
+    font-weight: 600 !important;
+    font-size: 24px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    outline: none !important;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) !important;
+    padding: 12px 24px !important;
+    transition: all 0.3s ease;
+}
+
+.wp-block-button.is-style-zentra-primary .wp-block-button__link:hover,
+.z-btn-primary:hover {
+    background-color: #d4f234 !important;
+    /* Slightly darker lemon */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(228, 255, 48, 0.4) !important;
+}
+
+
+/* --- LOGIN BUTTON (Simple Text) --- */
+.login-btn {
+    background: transparent !important;
+    color: var(--wp--preset--color--white) !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.login-btn:hover {
+    color: var(--wp--preset--color--lemon) !important;
+    background: transparent !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Zentra Secondary (Transparent / White Outline) */
+.wp-block-button.is-style-zentra-secondary .wp-block-button__link,
+.z-btn-secondary {
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFFFFF !important;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25) !important;
+    border-radius: 7px !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    outline: none !important;
+    padding: 12px 24px !important;
+    transition: all 0.3s ease;
+}
+
+.wp-block-button.is-style-zentra-secondary .wp-block-button__link:hover,
+.z-btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    transform: translateY(-2px);
+    border-color: var(--wp--preset--color--lemon) !important;
+    color: var(--wp--preset--color--lemon) !important;
+}
+
+
+
+/* Ensure no default outline on any Zentra button links */
+.wp-block-button.is-style-zentra-primary .wp-block-button__link:focus,
+.wp-block-button.is-style-zentra-primary .wp-block-button__link:active,
+.wp-block-button.is-style-zentra-secondary .wp-block-button__link:focus,
+.wp-block-button.is-style-zentra-secondary .wp-block-button__link:active {
+    outline: none !important;
+}
+
+/* Custom .z-btn styles removed - now driven by theme.json + Variation CSS */
+
+/* Hero layout styles moved to /blocks/hero/hero.css */
+
+
+/* Slide 2 styles moved */
+
+
+/* Hero slide 3 moved */
+
+
+/* Hero media queries moved to block folder */
+
+/* --- SECTION BANNER COMPONENT (Flexible) --- */
+.z-section-banner-wrapper {
+    width: 100%;
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+    overflow: hidden;
+}
+
+.z-section-banner {
+    background-color: var(--wp--preset--color--blue-banner);
+    color: var(--wp--preset--color--white);
+    padding: 16px 24px;
+    border-radius: 0 100px 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(20px, 4vw, 28px);
+    font-weight: 700;
+    font-family: var(--wp--preset--font-family--poppins);
+    box-shadow: 0 4px 15px rgba(0, 139, 255, 0.2);
+    position: relative;
+    width: 100%;
+    max-width: 1032px;
+    min-height: 92px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.z-section-description {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+    text-align: center;
+    font-size: clamp(18px, 3vw, 25px);
+    color: var(--wp--preset--color--navy);
+    margin: 5rem auto 0 auto;
+    font-family: var(--wp--preset--font-family--poppins);
+    font-weight: 500;
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+
+
+
+@media (max-width: 768px) {
+
+
+
+    .z-section-banner {
+        border-radius: 0 50px 50px 0;
+        padding: 12px 30px;
+        margin-top: 2rem;
+    }
+
+    .z-section-description {
+        margin-top: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .wp-block-button.is-style-zentra-primary .wp-block-button__link,
+    .z-btn-primary,
+    .wp-block-button.is-style-zentra-secondary .wp-block-button__link,
+    .z-btn-secondary,
+    .login-btn {
+        font-size: 18px !important;
+        padding: 10px 20px !important;
+    }
+
+    .z-section-banner-wrapper {
+        margin-top: 2rem;
+    }
+}
+
+/* --- REUSABLE SOFT BLOBS BACKGROUND --- */
+.z-has-soft-blobs {
+    position: relative;
+    background-color: #FFFEFA;
+    z-index: 0;
+}
+
+.z-has-soft-blobs::before,
+.z-has-soft-blobs::after {
+    content: '';
+    position: absolute;
+    width: 90vw;
+    height: 90vw;
+    max-width: 1200px;
+    max-height: 1400px;
+    background: radial-gradient(circle, rgba(0, 139, 255, 1) 0%, rgba(0, 139, 255, 0) 70%);
+    filter: blur(140px);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.z-has-soft-blobs::before {
+    top: -60%;
+    right: -20%;
+}
+
+.z-has-soft-blobs::after {
+    bottom: -60%;
+    left: -20%;
+}

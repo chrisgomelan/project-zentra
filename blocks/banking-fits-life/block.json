@@ -1,0 +1,45 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "child-zentra/banking-fits-life",
+    "version": "1.0.0",
+    "title": "Zentra Banking Fits Your Life",
+    "category": "widgets",
+    "icon": "smartphone",
+    "description": "Premium features section with laptop image and checkmarks on a dark background.",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Banking That Fits Your Life"
+        },
+        "mainImage": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/02/laptop-dashboard.webp"
+        },
+        "mainImageAlt": {
+            "type": "string",
+            "default": "Zentra Banking Dashboard on Laptop"
+        },
+        "features": {
+            "type": "array",
+            "default": [
+                "No physical branches required",
+                "24/7 access worldwide",
+                "Instant account control",
+                "Low transaction fees",
+                "Smart automation tools"
+            ]
+        },
+        "bgColor": {
+            "type": "string",
+            "default": "#0F2A4A"
+        }
+    },
+    "supports": {
+        "html": false,
+        "anchor": true
+    },
+    "textdomain": "child-zentra",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}
