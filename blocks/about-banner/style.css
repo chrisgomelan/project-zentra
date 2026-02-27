@@ -63,8 +63,8 @@
 
 .z-about-banner-tagline {
     font-family: var(--wp--preset--font-family--poppins, 'Poppins', sans-serif);
-    font-size: 18px;
-    font-weight: 600;
+    font-size: 24px;
+    font-weight: 400;
     background: linear-gradient(90deg, #008BFF 0%, #E4FF30 50%, #008BFF 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;

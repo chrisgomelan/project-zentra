@@ -21,6 +21,7 @@ body {
     overflow-x: hidden;
     margin: 0;
     padding: 0;
+    background: #FFFFF4;
 }
 
 /* Remove WordPress Block Gaps between these specific sections */
