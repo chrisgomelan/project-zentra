@@ -1,4 +1,8 @@
 <?php
+// Exit if accessed directly outside of WordPress
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 //Enqueue parent and child theme styles
 function zentra_child_enqueue_styles()
 {
