@@ -75,5 +75,6 @@
   ],
   "intelephense.environment.includePaths": [
     "vendor/php-stubs/wordpress-stubs"
-  ]
+  ],
+  "snyk.advanced.autoSelectOrganization": true
 }
